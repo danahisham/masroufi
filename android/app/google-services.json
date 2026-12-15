@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "581470008579",
+    "project_id": "masroufi-9e583",
+    "storage_bucket": "masroufi-9e583.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581470008579:android:814904b97cf234a7c1e536",
+        "android_client_info": {
+          "package_name": "com.example.my_firstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlIwO3To3lLm8N3DJ5w69vVblIXMHJy5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
